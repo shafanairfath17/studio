@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Stylish blue t-shirt for men.",
+      "imageUrl": "https://images.unsplash.com/photo-1558171813-4c088753af8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibHVlJTIwdC1zaGlydHxlbnwwfHx8fDE3NTg4MTE5NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue t-shirt"
+    },
+    {
+      "id": "2",
+      "description": "Modern wireless headphones with noise cancellation.",
+      "imageUrl": "https://images.unsplash.com/photo-1637780852590-8ab27248ec41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzU4ODAxMTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "3",
+      "description": "Elegant summer dress with floral pattern.",
+      "imageUrl": "https://images.unsplash.com/photo-1659576294143-1da218a2d82e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VtbWVyJTIwZHJlc3N8ZW58MHx8fHwxNzU4ODM3NDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer dress"
+    },
+    {
+      "id": "4",
+      "description": "Comfortable running shoes for athletes.",
+      "imageUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzU4ODA3NDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "5",
+      "description": "Smart watch with health tracking features.",
+      "imageUrl": "https://images.unsplash.com/photo-1579721840641-7d0e67f1204e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc1ODgyMjM5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "6",
+      "description": "Ceramic coffee mug with a minimalist design.",
+      "imageUrl": "https://images.unsplash.com/photo-1546379753-abb7fd8cfb93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb2ZmZWUlMjBtdWd8ZW58MHx8fHwxNzU4ODY3MTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee mug"
+    },
+    {
+      "id": "7",
+      "description": "Durable leather backpack for travel.",
+      "imageUrl": "https://images.unsplash.com/photo-1668954443591-ea2072a6b4b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZWF0aGVyJTIwYmFja3BhY2t8ZW58MHx8fHwxNzU4ODQ1NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather backpack"
+    },
+    {
+      "id": "8",
+      "description": "Professional-grade digital camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1590292339438-5fc3be7fca9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwY2FtZXJhfGVufDB8fHx8MTc1ODg1Mzk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital camera"
+    },
+    {
+      "id": "9",
+      "description": "Organic green tea leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1606441393961-bb2331b77d55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmVlbiUyMHRlYXxlbnwwfHx8fDE3NTg4MDk5Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green tea"
+    },
+    {
+      "id": "10",
+      "description": "Cozy wool blanket for cold nights.",
+      "imageUrl": "https://images.unsplash.com/photo-1656944850559-67bb7a03db43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b29sJTIwYmxhbmtldHxlbnwwfHx8fDE3NTg4NDMwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool blanket"
+    },
+    {
+      "id": "11",
+      "description": "Classic blue jeans for a timeless look.",
+      "imageUrl": "https://images.unsplash.com/photo-1604176354204-9268737828e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVlJTIwamVhbnN8ZW58MHx8fHwxNzU4ODQ3NTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue jeans"
+    },
+    {
+      "id": "12",
+      "description": "Stainless steel water bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1664714628878-9d2aa898b9e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NTg3OTc0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    }
+  ]
 }
